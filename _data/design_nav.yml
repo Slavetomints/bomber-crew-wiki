@@ -1,0 +1,6 @@
+- { key: aircraft, name: Aircraft, icon: Icon_Piloting }
+- { key: crew, name: Crew, icon: Icon_Armour }
+- { key: enemies, name: Enemies, icon: Icon_AceFighter }
+- { key: missions, name: Missions, icon: UITagIconIntelPhoto }
+- { key: tools, name: Guide, icon: Icon_Engineering }
+- { key: more, name: More, icon: Icon_Announcements }

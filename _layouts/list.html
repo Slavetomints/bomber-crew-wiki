@@ -1,0 +1,7 @@
+---
+layout: design
+---
+{% assign a = page.a %}<nav class="crumbs" aria-label="Where you are"><a href="/design/">Home</a></nav><h1>{{ a.title }}</h1>
+<div class="tools">{% if a.tags.size > 0 %}<div class="tabs"><button class="btn" data-pick="" aria-pressed="true">All</button>{% for t in a.tags %}<button class="btn" data-pick="{{ t }}" aria-pressed="false">{{ t }}</button>{% endfor %}</div>{% endif %}
+<label class="flt">Filter <input id="flt" type="search"></label>{% if a.sorts.size > 0 %}<label>Sort by <select id="sort"><option value="">Game order</option><option value="name">Name</option>{% for s in a.sorts %}<option>{{ s }}</option>{% endfor %}</select></label>{% endif %}<span id="count" role="status">{{ a.rows.size }}</span></div>
+<ul class="guns panel{% if a.sorts.size == 0 %} short{% endif %}">{% for r in a.rows %}<li data-t="{{ r.tag }}" data-n="{{ r.name | downcase | escape }}"{% if a.sorts.size > 0 %} data-v="{{ r.v | jsonify | escape }}"{% endif %}><a class="row big" href="{{ r.url }}"><img{% if r.pix %} class="pix"{% endif %} src="{{ r.img }}" alt="" loading="lazy"><b>{{ r.name | escape }}{% if r.sub %}<small>{{ r.sub }}</small>{% endif %}</b>{% for s in r.st %}<span class="st" title="{{ s[0] }}">{% if s[2] %}<img src="/assets/ui/{{ s[2] }}.png" alt="{{ s[0] }}">{% else %}<i>{{ s[0] | replace: "Damage per second", "DPS" | replace: "Top speed", "Speed" }}</i>{% endif %}{{ s[1] }}</span>{% endfor %}</a></li>{% endfor %}</ul>

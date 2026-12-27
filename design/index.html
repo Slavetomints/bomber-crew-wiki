@@ -1,0 +1,20 @@
+---
+layout: design
+title: Bomber Crew Wiki
+section: missions
+kind: home
+---
+{% assign d = site.data.design %}
+<section class="hut" aria-label="Campaign map">
+<h1 class="vh">Bomber Crew Wiki</h1>
+<div class="lamps" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="wall"><div class="zoom"><img src="/assets/ui/campaign-map.webp" alt="The campaign map of Europe" width="2048" height="1024">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">{% for k in d.keys %}<line class="route" data-m="{{ k.slug }}" x1="{{ d.base[0] }}" y1="{{ d.base[1] }}" x2="{{ k.at[0] }}" y2="{{ k.at[1] }}"/>{% endfor %}</svg>
+<span class="pin home-base" style="left:{{ d.base[0] }}%;top:{{ d.base[1] }}%" title="RAF Woodbridge"><img src="/assets/ui/UITagIconLand.png" alt="RAF Woodbridge"></span>
+{% for k in d.keys %}<button class="pin" data-m="{{ k.slug }}" style="left:{{ k.at[0] }}%;top:{{ k.at[1] }}%" aria-pressed="false"><img src="/assets/ui/UITagIconTarget.png" alt=""><span>{{ k.name }}</span></button>{% endfor %}</div></div>
+<div class="board"><p class="chalk-top">Critical missions</p>
+{% for k in d.keys %}<article class="card" data-m="{{ k.slug }}"{% unless forloop.first %} hidden{% endunless %}><h2>{{ k.name }}</h2><div class="cardin"><img class="photo" src="/assets/ui/{{ k.photo }}.webp" alt="Recon photo of the target" width="256" height="256"{% unless forloop.first %} loading="lazy"{% endunless %}>
+<dl><div><dt>Funds</dt><dd><img src="/assets/ui/Icon_Funds.png" alt="" width="22" height="22">{{ k.money }}</dd></div><div><dt>Intel</dt><dd><img src="/assets/ui/Icon_Intel.png" alt="" width="22" height="22">{{ k.intel }}</dd></div><div><dt>Intel needed</dt><dd>{{ k.needs }}</dd></div></dl></div>
+<a class="btn go" href="/missions/{{ k.slug }}/">Open mission</a></article>{% endfor %}</div>
+</section>
+<section class="racks">{% for t in site.data.design_nav %}<div class="panel rack"><h2>{{ t.name }}</h2><ul>{% for r in site.data.menus[t.key] %}<li><a class="row" href="{{ r[1] }}"><b>{{ r[0] }}</b><span class="n">{{ r[2] }}</span></a></li>{% endfor %}</ul></div>{% endfor %}</section>

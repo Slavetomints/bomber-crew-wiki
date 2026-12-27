@@ -1,0 +1,3 @@
+title: Bomber Crew wiki
+game_build: "13221080"
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]

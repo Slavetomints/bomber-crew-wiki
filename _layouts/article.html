@@ -1,0 +1,13 @@
+---
+layout: design
+---
+{% assign a = page.a %}<nav class="crumbs" aria-label="Where you are"><a href="/design/">Home</a> / <a href="{{ a.group_url }}">{{ a.group }}</a></nav>
+{% if a.pic == "stage" %}<div class="stage"><h1>{{ a.title | escape }}</h1><img src="{{ a.img }}" alt="{{ a.title | escape }}"></div>{% else %}<h1 class="t">{% if a.pic == "icon" %}<img src="{{ a.icon }}" alt="" width="46" height="46">{% endif %}{{ a.title | escape }}</h1>{% endif %}
+{% if a.pic == "banner" %}<img class="banner" src="{{ a.img }}" alt="{{ a.title | escape }}">{% endif %}
+{% capture side %}{% if a.pic == "portrait" or a.pic == "photo" or a.pic == "pixel" %}<img class="face {{ a.pic }}" src="{{ a.img }}" alt="{{ a.title | escape }}">{% endif %}{% if a.stats.size > 0 %}<dl>{% for s in a.stats %}<div><dt>{% if s[2] %}<img src="/assets/ui/{{ s[2] }}.png" alt="">{% endif %}{{ s[0] }}</dt><dd>{{ s[1] }}</dd></div>{% endfor %}</dl>{% endif %}{% if a.facts.size > 0 %}<p>{% for f in a.facts %}<span><b>{{ f[0] }}</b> {{ f[1] }}</span>{% endfor %}</p>{% endif %}{% endcapture %}{% assign has = side | strip | size %}
+<div class="cols{% if has == 0 %} one{% endif %}">{% if has > 0 %}<aside class="stats">{{ side }}</aside>{% endif %}
+<article class="panel text">{{ a.lead }}{% if a.toc.size > 2 %}<details class="toc" open><summary>Contents</summary><ol>{% for t in a.toc %}<li><a href="#{{ t[0] }}">{{ t[1] }}</a></li>{% endfor %}<li><a href="#sources">Sources</a></li></ol></details>{% endif %}
+{{ a.body }}<h2 id="sources">Sources</h2><ol class="src"><li id="s1">Bomber Crew, build {{ site.game_build }}</li></ol>{{ a.raw }}</article></div>
+<div class="foot">{% if a.back.size > 0 %}<section class="tag"><h2>What links here</h2>{% for b in a.back %}<a href="{{ b[1] }}">{{ b[0] | escape }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}{% if a.more > 0 %} and {{ a.more }} more{% endif %}</section>{% endif %}
+<section class="tag"><h2>Category</h2><a href="{{ a.group_url }}">{{ a.group }}</a></section></div>
+<p class="legal">Unofficial fan site. Bomber Crew belongs to Runner Duck and Curve Games.</p>

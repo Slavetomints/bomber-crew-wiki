@@ -1,0 +1,2122 @@
+{
+ "keys": [
+  {
+   "slug": "operation-chariot",
+   "name": "Operation Chariot",
+   "at": [
+    24.86,
+    58.42
+   ],
+   "money": 3000,
+   "intel": 500,
+   "needs": 700,
+   "photo": "MissionTarget_SubmarineBase",
+   "briefing": "We will be supporting a daring commando raid on the impenetrable U-boat base at Saint-Nazaire. \nThey will ram the base in a ship packed with explosives, before disembarking and detonating the charges - it'll be quite a show!"
+  },
+  {
+   "slug": "operation-hydra",
+   "name": "Operation Hydra",
+   "at": [
+    60.15,
+    13.16
+   ],
+   "money": 4000,
+   "intel": 1000,
+   "needs": 2500,
+   "photo": "MissionTarget_FuelDump",
+   "briefing": "Tonight we strike at the heart of the enemy's vengeance weapon production. All liquid oxygen plants at the facility must be destroyed, or we'll be going back tomorrow night! This reign of terror must be stopped!"
+  },
+  {
+   "slug": "bouncing-bomb-test-run",
+   "name": "Bouncing Bomb Test Run",
+   "at": [
+    23.97,
+    35.29
+   ],
+   "money": 4000,
+   "intel": 1250,
+   "needs": 2700,
+   "photo": "MissionTarget_TrainingDam",
+   "briefing": "We're planning a big raid on a hydroelectric dam - this is your chance to get to grips with this new type of bomb before the big day!"
+  },
+  {
+   "slug": "operation-chastise",
+   "name": "Operation Chastise",
+   "at": [
+    51.06,
+    37.35
+   ],
+   "money": 6000,
+   "intel": 1500,
+   "needs": 7500,
+   "photo": "MissionTarget_Dam",
+   "briefing": "We'll be knocking out a dam that supplies an enemy hydroelectric power station. \nTo do this we'll be dropping an experimental bouncing bomb - you'll be flying low and facing enemy AA guns, so give it your best shot!"
+  },
+  {
+   "slug": "operation-lelantos",
+   "name": "Operation Lelantos",
+   "at": [
+    46.62,
+    35.64
+   ],
+   "money": 8000,
+   "intel": 1500,
+   "needs": 15000,
+   "photo": "MissionTarget_EnemyHQ",
+   "briefing": "We've received intelligence that a high-ranking enemy officer is visiting a secret HQ at Alderhorst. \nThe area is scattered with radar sites, avoid them at all costs and take the enemy by surprise!"
+  },
+  {
+   "slug": "operation-overlord",
+   "name": "Operation Overlord",
+   "at": [
+    36.27,
+    50.82
+   ],
+   "money": 10000,
+   "intel": 1500,
+   "needs": 22000,
+   "photo": "MissionTarget_ArtilleryEmplacement",
+   "briefing": "This is the big one! We'll be supporting the invasion force as they take the beaches of Normandy. Use your bombs sparingly and be ready for anything! Good luck!"
+  },
+  {
+   "slug": "operation-fortress",
+   "name": "Operation Fortress",
+   "at": [
+    54.75,
+    19.28
+   ],
+   "money": 10000,
+   "intel": 2000,
+   "needs": 30000,
+   "photo": "MissionTarget_PowerStation",
+   "briefing": "The Flak Tower at Hamburg is putting up fierce resistance! Knock out the surrounding power stations to disable its searchlights."
+  },
+  {
+   "slug": "operation-zeus",
+   "name": "Operation Zeus",
+   "at": [
+    54.41,
+    33.47
+   ],
+   "money": 10000,
+   "intel": 2000,
+   "needs": 38000,
+   "photo": "MissionTarget_EnemyAirbase",
+   "briefing": "In preparation for the final blow to the enemy, we must take out their main defensive airbases. Expect the heaviest resistance!"
+  },
+  {
+   "slug": "operation-nemesis",
+   "name": "Operation Nemesis",
+   "at": [
+    58.69,
+    23.53
+   ],
+   "money": 10000,
+   "intel": 2000,
+   "needs": 40000,
+   "photo": "MissionTarget_BunkerLarge",
+   "briefing": "Our spies have revealed the location of the Fuhrer's bunker! It is located beneath a large square in the west of the city. One good hit with a Grand Slam from high altitude and we can bring this to an abrupt end!"
+  }
+ ],
+ "base": [
+  31.11,
+  23.63
+ ],
+ "guns": [
+  {
+   "slug": "303x1-mk-1-plus-ammo-feed",
+   "name": ".303x1 Mk 1 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 875,
+   "intel": 0,
+   "weight": 150,
+   "guns": 1,
+   "belt": 900,
+   "feed": 1,
+   "shot": 5,
+   "dps": 67,
+   "model": "B17_GunTurret_303_X1_01",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [
+    "Waist Left",
+    "Waist Right"
+   ],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "303x1-mk-2-plus-ammo-feed",
+   "name": ".303x1 Mk 2 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 1850,
+   "intel": 2500,
+   "weight": 200,
+   "guns": 1,
+   "belt": 1200,
+   "feed": 1,
+   "shot": 6.25,
+   "dps": 83,
+   "model": "B17_GunTurret_303_X1_02",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "b-17-303x2-mk-1-plus-ammo-feed",
+   "name": ".303x2 Mk 1 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 2000,
+   "intel": 0,
+   "weight": 300,
+   "guns": 2,
+   "belt": 900,
+   "feed": 1,
+   "shot": 5,
+   "dps": 133,
+   "model": "B17_GunTurret_303_X2_01",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [
+    "Tail Turret",
+    "Mid-Upper Turret"
+   ],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "50x1-mk-1-plus-ammo-feed",
+   "name": ".50x1 Mk 1 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 2000,
+   "intel": 4000,
+   "weight": 200,
+   "guns": 1,
+   "belt": 600,
+   "feed": 1,
+   "shot": 10,
+   "dps": 105,
+   "model": "B17_GunTurret_50cal_X1_01",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-303x2-mk-1-plus-ammo-feed-ball",
+   "name": ".303x2 Mk 1 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 2500,
+   "intel": 0,
+   "weight": 300,
+   "guns": 2,
+   "belt": 900,
+   "feed": 1,
+   "shot": 5,
+   "dps": 133,
+   "model": "B17_GunTurret_303_X2_Ball_01",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [
+    "Ball Turret"
+   ],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "303x1-mk-3-plus-ammo-feed",
+   "name": ".303x1 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 3250,
+   "intel": 6000,
+   "weight": 250,
+   "guns": 1,
+   "belt": 1500,
+   "feed": 1,
+   "shot": 7.5,
+   "dps": 100,
+   "model": "B17_GunTurret_303_X1_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "50x1-mk-2-plus-ammo-feed",
+   "name": ".50x1 Mk 2 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 3450,
+   "intel": 7500,
+   "weight": 250,
+   "guns": 1,
+   "belt": 900,
+   "feed": 1,
+   "shot": 12.5,
+   "dps": 132,
+   "model": "B17_GunTurret_50cal_X1_02",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-303x2-mk-2-plus-ammo-feed-ball",
+   "name": ".303x2 Mk 2 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 4000,
+   "intel": 2500,
+   "weight": 350,
+   "guns": 2,
+   "belt": 1200,
+   "feed": 1,
+   "shot": 6.25,
+   "dps": 167,
+   "model": "B17_GunTurret_303_X2_Ball_02",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "b-17-303x2-mk-2-plus-ammo-feed",
+   "name": ".303x2 Mk 2 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 4500,
+   "intel": 2500,
+   "weight": 350,
+   "guns": 2,
+   "belt": 1200,
+   "feed": 1,
+   "shot": 6.25,
+   "dps": 167,
+   "model": "B17_GunTurret_303_X2_02",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "50x1-mk-3-plus-ammo-feed",
+   "name": ".50x1 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 4750,
+   "intel": 9500,
+   "weight": 300,
+   "guns": 1,
+   "belt": 1200,
+   "feed": 1,
+   "shot": 15,
+   "dps": 158,
+   "model": "B17_GunTurret_50cal_X1_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-50x2-mk-1-plus-ammo-feed",
+   "name": ".50x2 Mk 1 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 5000,
+   "intel": 4000,
+   "weight": 400,
+   "guns": 2,
+   "belt": 600,
+   "feed": 1,
+   "shot": 10,
+   "dps": 211,
+   "model": "B17_GunTurret_50cal_X2_01",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-50x2-mk-1-plus-ammo-feed-ball",
+   "name": ".50x2 Mk 1 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 5000,
+   "intel": 4000,
+   "weight": 400,
+   "guns": 2,
+   "belt": 600,
+   "feed": 1,
+   "shot": 10,
+   "dps": 211,
+   "model": "B17_GunTurret_50cal_X2_Ball_01",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-303x2-mk-3-plus-ammo-feed-ball",
+   "name": ".303x2 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 7000,
+   "intel": 6000,
+   "weight": 400,
+   "guns": 2,
+   "belt": 1500,
+   "feed": 1,
+   "shot": 7.5,
+   "dps": 200,
+   "model": "B17_GunTurret_303_X2_Ball_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "b-17-303x2-mk-3-plus-ammo-feed",
+   "name": ".303x2 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 7000,
+   "intel": 6000,
+   "weight": 400,
+   "guns": 2,
+   "belt": 1500,
+   "feed": 1,
+   "shot": 7.5,
+   "dps": 200,
+   "model": "B17_GunTurret_303_X2_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "b-17-50x2-mk-2-plus-ammo-feed",
+   "name": ".50x2 Mk 2 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 8000,
+   "intel": 7500,
+   "weight": 450,
+   "guns": 2,
+   "belt": 900,
+   "feed": 1,
+   "shot": 12.5,
+   "dps": 263,
+   "model": "B17_GunTurret_50cal_X2_02",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-50x2-mk-2-plus-ammo-feed-ball",
+   "name": ".50x2 Mk 2 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 8000,
+   "intel": 7500,
+   "weight": 450,
+   "guns": 2,
+   "belt": 900,
+   "feed": 1,
+   "shot": 12.5,
+   "dps": 263,
+   "model": "B17_GunTurret_50cal_X2_Ball_02",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-303x4-mk-3-plus-ammo-feed",
+   "name": ".303x4 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 10000,
+   "intel": 8500,
+   "weight": 500,
+   "guns": 4,
+   "belt": 1500,
+   "feed": 1,
+   "shot": 7.5,
+   "dps": 400,
+   "model": "B17_GunTurret_303_X4_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "b-17-303x4-mk-3-plus-ammo-feed-ball",
+   "name": ".303x4 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 10000,
+   "intel": 8500,
+   "weight": 500,
+   "guns": 4,
+   "belt": 1500,
+   "feed": 1,
+   "shot": 7.5,
+   "dps": 400,
+   "model": "B17_GunTurret_303_X4_Ball_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "b-17-50x2-mk-3-plus-ammo-feed-ball",
+   "name": ".50x2 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 11500,
+   "intel": 9500,
+   "weight": 500,
+   "guns": 2,
+   "belt": 1200,
+   "feed": 1,
+   "shot": 15,
+   "dps": 316,
+   "model": "B17_GunTurret_50cal_X2_Ball_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-50x2-mk-3-plus-ammo-feed",
+   "name": ".50x2 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 11500,
+   "intel": 9500,
+   "weight": 500,
+   "guns": 2,
+   "belt": 1200,
+   "feed": 1,
+   "shot": 15,
+   "dps": 316,
+   "model": "B17_GunTurret_50cal_X2_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-50x4-mk-3-plus-ammo-feed",
+   "name": ".50x4 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 14000,
+   "intel": 12500,
+   "weight": 600,
+   "guns": 4,
+   "belt": 1200,
+   "feed": 1,
+   "shot": 15,
+   "dps": 632,
+   "model": "B17_GunTurret_50cal_X4_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "b-17-50x4-mk-3-plus-ammo-feed-ball",
+   "name": ".50x4 Mk 3 + Ammo Feed",
+   "bomber": "b-17",
+   "dlc": "usaaf",
+   "cost": 14000,
+   "intel": 12500,
+   "weight": 600,
+   "guns": 4,
+   "belt": 1200,
+   "feed": 1,
+   "shot": 15,
+   "dps": 632,
+   "model": "B17_GunTurret_50cal_X4_Ball_03",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "303x2-mk-1",
+   "name": ".303x2 Mk 1",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 1750,
+   "intel": 0,
+   "weight": 300,
+   "guns": 2,
+   "belt": 900,
+   "feed": false,
+   "shot": 5,
+   "dps": 133,
+   "model": "GunTurrets_303Mk1X2",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [
+    "Tail Turret",
+    "Mid-Upper Turret",
+    "Nose Turret"
+   ],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "303x2-mk-2",
+   "name": ".303x2 Mk 2",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 3000,
+   "intel": 400,
+   "weight": 400,
+   "guns": 2,
+   "belt": 900,
+   "feed": false,
+   "shot": 6.25,
+   "dps": 167,
+   "model": "GunTurrets_303Mk2X2",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "303x2-mk-1-plus-ammo-feed",
+   "name": ".303x2 Mk 1 + Ammo Feed",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 4000,
+   "intel": 1250,
+   "weight": 550,
+   "guns": 2,
+   "belt": 900,
+   "feed": true,
+   "shot": 5,
+   "dps": 133,
+   "model": "GunTurrets_303Mk1X2",
+   "text": "With an ammo feed, ammo belts are automatically restocked without having to go to the ammo box.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "303x2-mk-2-plus-ammo-feed",
+   "name": ".303x2 Mk 2 + Ammo Feed",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 5000,
+   "intel": 4000,
+   "weight": 700,
+   "guns": 2,
+   "belt": 900,
+   "feed": true,
+   "shot": 6.25,
+   "dps": 167,
+   "model": "GunTurrets_303Mk2X2",
+   "text": "With an ammo feed, ammo belts are automatically restocked without having to go to the ammo box.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "303x2-mk-3",
+   "name": ".303x2 Mk 3",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 5000,
+   "intel": 4000,
+   "weight": 450,
+   "guns": 2,
+   "belt": 1200,
+   "feed": false,
+   "shot": 7,
+   "dps": 187,
+   "model": "GunTurrets_303Mk3X2",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "50x2-mk-1",
+   "name": ".50x2 Mk 1",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 5000,
+   "intel": 7500,
+   "weight": 300,
+   "guns": 2,
+   "belt": 600,
+   "feed": false,
+   "shot": 10,
+   "dps": 211,
+   "model": "GunTurrets_50calMk1X2",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "20mm-cannon-mk-1",
+   "name": "20mm Cannon Mk 1",
+   "bomber": "lancaster",
+   "dlc": "secret-weapons",
+   "cost": 5000,
+   "intel": 1000,
+   "weight": 500,
+   "guns": 2,
+   "belt": 400,
+   "feed": false,
+   "shot": 22,
+   "dps": 352,
+   "model": "GunTurrets_Cannon20mmMk1X2",
+   "text": "Devastatingly powerful, but with a relatively slow rate of fire.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": "20mm Cannon",
+     "damage": 22
+    },
+    {
+     "kind": "incendiary",
+     "name": "20mm Cannon Incendiary",
+     "damage": 29
+    },
+    {
+     "kind": "armour piercing",
+     "name": "20mm Cannon Armour Piercing",
+     "damage": 26
+    },
+    {
+     "kind": "high explosive",
+     "name": "20mm Cannon High Explosive",
+     "damage": 28
+    }
+   ]
+  },
+  {
+   "slug": "303x4-mk-3",
+   "name": ".303x4 Mk 3",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 7500,
+   "intel": 13000,
+   "weight": 900,
+   "guns": 4,
+   "belt": 1200,
+   "feed": false,
+   "shot": 7,
+   "dps": 373,
+   "model": "GunTurrets_303Mk3X4",
+   "text": "A gun turret with 4 guns is twice as effective, but will use up ammo far quicker!",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "50x2-mk-2",
+   "name": ".50x2 Mk 2",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 7500,
+   "intel": 18000,
+   "weight": 400,
+   "guns": 2,
+   "belt": 600,
+   "feed": false,
+   "shot": 12.5,
+   "dps": 263,
+   "model": "GunTurrets_50calMk2X2",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "20mm-cannon-mk-2",
+   "name": "20mm Cannon Mk 2",
+   "bomber": "lancaster",
+   "dlc": "secret-weapons",
+   "cost": 7500,
+   "intel": 12000,
+   "weight": 750,
+   "guns": 2,
+   "belt": 600,
+   "feed": false,
+   "shot": 27.5,
+   "dps": 440,
+   "model": "GunTurrets_Cannon20mmMk2X2",
+   "text": "Devastatingly powerful, but with a relatively slow rate of fire.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": "20mm Cannon",
+     "damage": 22
+    },
+    {
+     "kind": "incendiary",
+     "name": "20mm Cannon Incendiary",
+     "damage": 29
+    },
+    {
+     "kind": "armour piercing",
+     "name": "20mm Cannon Armour Piercing",
+     "damage": 26
+    },
+    {
+     "kind": "high explosive",
+     "name": "20mm Cannon High Explosive",
+     "damage": 28
+    }
+   ]
+  },
+  {
+   "slug": "50x2-mk-1-plus-ammo-feed",
+   "name": ".50x2 Mk 1 + Ammo Feed",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 7750,
+   "intel": 19000,
+   "weight": 550,
+   "guns": 2,
+   "belt": 600,
+   "feed": true,
+   "shot": 10,
+   "dps": 211,
+   "model": "GunTurrets_50calMk1X2",
+   "text": "With an ammo feed, ammo belts are automatically restocked without having to go to the ammo box.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "303x2-mk-3-plus-ammo-feed",
+   "name": ".303x2 Mk 3 + Ammo Feed",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 8000,
+   "intel": 14000,
+   "weight": 1100,
+   "guns": 2,
+   "belt": 1200,
+   "feed": true,
+   "shot": 7,
+   "dps": 187,
+   "model": "GunTurrets_303Mk3X2",
+   "text": "With an ammo feed, ammo belts are automatically restocked without having to go to the ammo box.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "303x4-mk-4",
+   "name": ".303x4 Mk 4",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 10000,
+   "intel": 26000,
+   "weight": 950,
+   "guns": 4,
+   "belt": 1500,
+   "feed": false,
+   "shot": 7.5,
+   "dps": 400,
+   "model": "GunTurrets_303Mk4X4",
+   "text": "A gun turret with 4 guns is twice as effective, but will use up ammo far quicker!",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "50x2-mk-3",
+   "name": ".50x2 Mk 3",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 10000,
+   "intel": 30000,
+   "weight": 500,
+   "guns": 2,
+   "belt": 900,
+   "feed": false,
+   "shot": 14,
+   "dps": 295,
+   "model": "GunTurrets_50calMk3X2",
+   "text": "Gun Turrets can be upgraded to do greater damage to enemy fighters, and to allow for more ammo per belt.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "20mm-cannon-mk-3",
+   "name": "20mm Cannon Mk 3",
+   "bomber": "lancaster",
+   "dlc": "secret-weapons",
+   "cost": 10000,
+   "intel": 25000,
+   "weight": 1000,
+   "guns": 2,
+   "belt": 800,
+   "feed": false,
+   "shot": 30.8,
+   "dps": 493,
+   "model": "GunTurrets_Cannon20mmMk3X2",
+   "text": "Devastatingly powerful, but with a relatively slow rate of fire.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": "20mm Cannon",
+     "damage": 22
+    },
+    {
+     "kind": "incendiary",
+     "name": "20mm Cannon Incendiary",
+     "damage": 29
+    },
+    {
+     "kind": "armour piercing",
+     "name": "20mm Cannon Armour Piercing",
+     "damage": 26
+    },
+    {
+     "kind": "high explosive",
+     "name": "20mm Cannon High Explosive",
+     "damage": 28
+    }
+   ]
+  },
+  {
+   "slug": "303x4-mk-3-plus-ammo-feed",
+   "name": ".303x4 Mk 3 + Ammo Feed",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 10500,
+   "intel": 25000,
+   "weight": 1150,
+   "guns": 4,
+   "belt": 1200,
+   "feed": true,
+   "shot": 7,
+   "dps": 373,
+   "model": "GunTurrets_303Mk3X4",
+   "text": "A gun turret with 4 guns is twice as effective, and also has an ammo feed!",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".303",
+     "damage": 5
+    },
+    {
+     "kind": "incendiary",
+     "name": ".303 Incendiary",
+     "damage": 7.5
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".303 Armour Piercing",
+     "damage": 7.5
+    },
+    {
+     "kind": "high explosive",
+     "name": ".303 High Explosive",
+     "damage": 15
+    }
+   ]
+  },
+  {
+   "slug": "50x2-mk-2-plus-ammo-feed",
+   "name": ".50x2 Mk 2 + Ammo Feed",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 11000,
+   "intel": 29000,
+   "weight": 650,
+   "guns": 2,
+   "belt": 600,
+   "feed": true,
+   "shot": 12.5,
+   "dps": 263,
+   "model": "GunTurrets_50calMk2X2",
+   "text": "With an ammo feed, ammo belts are automatically restocked without having to go to the ammo box.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "50x4-mk-3",
+   "name": ".50x4 Mk 3",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 12500,
+   "intel": 36000,
+   "weight": 750,
+   "guns": 4,
+   "belt": 900,
+   "feed": false,
+   "shot": 14,
+   "dps": 589,
+   "model": "GunTurrets_50calMk3X4",
+   "text": "A gun turret with 4 guns is twice as effective, but will use up ammo far quicker!",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "50x2-mk-3-plus-ammo-feed",
+   "name": ".50x2 Mk 3 + Ammo Feed",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 13500,
+   "intel": 35000,
+   "weight": 800,
+   "guns": 2,
+   "belt": 600,
+   "feed": true,
+   "shot": 14,
+   "dps": 295,
+   "model": "GunTurrets_50calMk3X2",
+   "text": "With an ammo feed, ammo belts are automatically restocked without having to go to the ammo box.",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "20mm-cannon-mk-3-ammo-feed",
+   "name": "20mm Cannon Mk 3 Ammo Feed",
+   "bomber": "lancaster",
+   "dlc": "secret-weapons",
+   "cost": 14000,
+   "intel": 27500,
+   "weight": 1200,
+   "guns": 2,
+   "belt": 800,
+   "feed": true,
+   "shot": 30.8,
+   "dps": 493,
+   "model": "GunTurrets_Cannon20mmMk3X2",
+   "text": "Devastatingly powerful, but with a relatively slow rate of fire. Features a direct ammo feed!",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": "20mm Cannon",
+     "damage": 22
+    },
+    {
+     "kind": "incendiary",
+     "name": "20mm Cannon Incendiary",
+     "damage": 29
+    },
+    {
+     "kind": "armour piercing",
+     "name": "20mm Cannon Armour Piercing",
+     "damage": 26
+    },
+    {
+     "kind": "high explosive",
+     "name": "20mm Cannon High Explosive",
+     "damage": 28
+    }
+   ]
+  },
+  {
+   "slug": "50x4-mk-4",
+   "name": ".50x4 Mk 4",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 15000,
+   "intel": 43000,
+   "weight": 800,
+   "guns": 4,
+   "belt": 1200,
+   "feed": false,
+   "shot": 14,
+   "dps": 589,
+   "model": "GunTurrets_50calMk4X4",
+   "text": "A gun turret with 4 guns is twice as effective, but will use up ammo far quicker!",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  },
+  {
+   "slug": "50x4-mk-3-plus-ammo-feed",
+   "name": ".50x4 Mk 3 + Ammo Feed",
+   "bomber": "lancaster",
+   "dlc": null,
+   "cost": 15500,
+   "intel": 44000,
+   "weight": 900,
+   "guns": 4,
+   "belt": 900,
+   "feed": true,
+   "shot": 14,
+   "dps": 589,
+   "model": "GunTurrets_50calMk3X4",
+   "text": "A gun turret with 4 guns is twice as effective, and also has an ammo feed!",
+   "fitted": [],
+   "ammo": [
+    {
+     "kind": "standard",
+     "name": ".50 cal",
+     "damage": 10
+    },
+    {
+     "kind": "incendiary",
+     "name": ".50 cal Incendiary",
+     "damage": 12
+    },
+    {
+     "kind": "armour piercing",
+     "name": ".50 cal Armour Piercing",
+     "damage": 15
+    },
+    {
+     "kind": "high explosive",
+     "name": ".50 cal High Explosive",
+     "damage": 18
+    }
+   ]
+  }
+ ],
+ "chariot": {
+  "name": "Operation Chariot",
+  "file": "C01_KEY",
+  "campaign": "Main Campaign",
+  "dlc": null,
+  "order": 6,
+  "briefing": "We will be supporting a daring commando raid on the impenetrable U-boat base at Saint-Nazaire. \nThey will ram the base in a ship packed with explosives, before disembarking and detonating the charges - it'll be quite a show!",
+  "money": 3000,
+  "intel": 500,
+  "key_mission": true,
+  "training": false,
+  "needs": "BRT",
+  "needs_intel": 700,
+  "unlocks": "C01_KEY",
+  "bomb_load": "BombLoad02_5x1000",
+  "fuel_bonus": 0,
+  "risk": 0,
+  "perk": null,
+  "repeat": false,
+  "repeat_after": 0,
+  "retry_after": 0,
+  "image": "MissionTarget_SubmarineBase",
+  "speech": [
+   "Blast! They've destroyed the ship. Return to base for debrief.",
+   "Good job! The ship is in position and the crew have fled!\nPrepare for the grand finale!",
+   "Those other submarines are backing off!\nSave the rest of your bombs for enemy gun emplacements!"
+  ],
+  "objects": {
+   "CommanderSpeech": 3,
+   "Waypoint": 6,
+   "PhotoTarget": 1,
+   "BombTarget_ArtilleryHazard": 3,
+   "OutOfBoundsVolume": 3,
+   "BombTarget_Factory": 1,
+   "WaypointPath": 1,
+   "BombTarget_SubmarineTorpedo": 4,
+   "BombBoat": 1,
+   "FighterWing": 7,
+   "CloudVolume": 3,
+   "AATurret": 4,
+   "TriggerVolume": 1,
+   "MissionTarget": 4,
+   "BombTarget_SubmarineBase": 1,
+   "MissionStart": 1,
+   "MissionConfig": 1,
+   "TriggerAccumulator": 1
+  },
+  "fighters_placed": {
+   "FockeWulf": 12,
+   "Bf110": 1,
+   "Me109": 7
+  },
+  "level": "Mission_C01_KEY(Boat escort)_lvl",
+  "slug": "operation-chariot",
+  "load": "\"Abnormal\"",
+  "load_count": 15,
+  "places": [
+   {
+    "kind": "Photo site",
+    "x": 49.36,
+    "y": 56.69
+   },
+   {
+    "kind": "Artillery",
+    "x": 15.63,
+    "y": 71.15
+   },
+   {
+    "kind": "Factory",
+    "x": 49.36,
+    "y": 56.69
+   },
+   {
+    "kind": "Torpedo submarine",
+    "x": 5.24,
+    "y": 51.6
+   },
+   {
+    "kind": "Bomb boat",
+    "x": 10.61,
+    "y": 31.58
+   },
+   {
+    "kind": "Fighters",
+    "x": 14.5,
+    "y": 80.78
+   },
+   {
+    "kind": "Torpedo submarine",
+    "x": 1.12,
+    "y": 53.47
+   },
+   {
+    "kind": "Anti-aircraft gun",
+    "x": 23.64,
+    "y": 81.03
+   },
+   {
+    "kind": "Fighters",
+    "x": 43.76,
+    "y": 62.93
+   },
+   {
+    "kind": "Fighters",
+    "x": 37.62,
+    "y": 72.52
+   },
+   {
+    "kind": "Fighters",
+    "x": 0.85,
+    "y": 65.23
+   },
+   {
+    "kind": "Artillery",
+    "x": 22.44,
+    "y": 79.91
+   },
+   {
+    "kind": "Fighters",
+    "x": 58.52,
+    "y": 56.87
+   },
+   {
+    "kind": "Anti-aircraft gun",
+    "x": 29.96,
+    "y": 81.56
+   },
+   {
+    "kind": "Torpedo submarine",
+    "x": 2.07,
+    "y": 45.78
+   },
+   {
+    "kind": "Submarine base",
+    "x": 26.84,
+    "y": 81.06
+   },
+   {
+    "kind": "RAF Woodbridge",
+    "x": 67.38,
+    "y": 8.33
+   },
+   {
+    "kind": "Torpedo submarine",
+    "x": 4.84,
+    "y": 59.49
+   },
+   {
+    "kind": "Artillery",
+    "x": 24.49,
+    "y": 86.02
+   },
+   {
+    "kind": "Fighters",
+    "x": 34.63,
+    "y": 91.67
+   },
+   {
+    "kind": "Fighters",
+    "x": 15.13,
+    "y": 38.92
+   },
+   {
+    "kind": "Anti-aircraft gun",
+    "x": 24.27,
+    "y": 81.01
+   },
+   {
+    "kind": "Anti-aircraft gun",
+    "x": 25.16,
+    "y": 86.25
+   }
+  ],
+  "kinds": [
+   "RAF Woodbridge",
+   "Submarine base",
+   "Bomb boat",
+   "Torpedo submarine",
+   "Artillery",
+   "Anti-aircraft gun",
+   "Factory",
+   "Photo site",
+   "Fighters"
+  ]
+ },
+ "rows": [
+  {
+   "group": "Aircraft",
+   "pages": 341,
+   "items": [
+    "Bombers 2",
+    "Parts, one page per level 154",
+    "Ammo 25",
+    "Bombs 6",
+    "Bomb loads 11",
+    "Stations 15",
+    "Bomber sections 7",
+    "Systems 11",
+    "Skins and nose art 110"
+   ]
+  },
+  {
+   "group": "Crew",
+   "pages": 384,
+   "items": [
+    "Gear 66",
+    "Gear presets 26",
+    "Roles 8",
+    "Abilities 27",
+    "Skills that scale 7",
+    "Traits 222",
+    "Ranks 6",
+    "Crew stats 8",
+    "Conditions 10",
+    "Carried items 4"
+   ]
+  },
+  {
+   "group": "Enemies and allies",
+   "pages": 98,
+   "items": [
+    "Enemy fighters 13",
+    "Aces 15",
+    "Rockets 3",
+    "Friendly fighters 2",
+    "Targets, ground threats and ships 53",
+    "Hazards 12"
+   ]
+  },
+  {
+   "group": "Missions",
+   "pages": 142,
+   "items": [
+    "Campaigns 3",
+    "Missions 66",
+    "Objectives 40",
+    "Campaign perks 3",
+    "Bases and maps 4",
+    "Weather 6",
+    "Game modes 4",
+    "Challenge modes 3",
+    "Challenge wave types 8",
+    "Challenge pickups 5"
+   ]
+  },
+  {
+   "group": "How it works",
+   "pages": 32,
+   "items": [
+    "Game mechanics 30",
+    "Hidden difficulty 2"
+   ]
+  },
+  {
+   "group": "Extras",
+   "pages": 133,
+   "items": [
+    "Achievements 30",
+    "How to Play pages 25",
+    "Tutorial steps 12",
+    "DLC 5",
+    "Soundtrack 49",
+    "Unused and cut 12"
+   ]
+  }
+ ],
+ "total": 1130
+}

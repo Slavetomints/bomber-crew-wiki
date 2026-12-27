@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>{{ page.title | escape }}{% unless page.kind == "home" %} | Bomber Crew Wiki{% endunless %}</title>
+<link rel="icon" href="/assets/ui/UITagIconTarget.png"><link rel="stylesheet" href="/assets/design.css?{{ site.time | date: '%s' }}"><script defer src="/assets/design.js?{{ site.time | date: '%s' }}"></script>
+</head>
+<body class="{{ page.kind }}">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="brand" href="/design/"><img src="/assets/ui/UITagIconTarget.png" alt="" width="34" height="34"><span>Bomber Crew Wiki<small>Unofficial</small></span></a>
+<form class="find" role="search" action="/search/"><label class="vh" for="q">Search the wiki</label><input id="q" name="q" type="search" placeholder="Search the wiki" autocomplete="off"><button class="btn go">Search</button><ul id="hits" hidden></ul></form>
+</header>
+<main id="main">{{ content }}</main>
+<nav class="bar" aria-label="Sections">{% for t in site.data.design_nav %}<details name="menu"{% if t.key == page.section %} class="on"{% endif %}><summary><img src="/assets/ui/{{ t.icon }}.png" alt="" width="24" height="24"><span>{{ t.name }}</span></summary><ul>{% for i in site.data.menus[t.key] %}<li><a href="{{ i[1] }}">{{ i[0] }}</a></li>{% endfor %}{% if t.key == "more" %}<li><a href="/random/">Random page</a></li>{% if jekyll.environment == "development" %}<li><a href="/">Progress</a></li>{% endif %}{% endif %}</ul></details>{% endfor %}</nav>
+</body></html>
